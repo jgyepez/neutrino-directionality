@@ -2,7 +2,11 @@
 
 Python code for analyzing and post-processing simulated inverse beta decay (IBD) events from [RATPAC2](https://github.com/rat-pac/ratpac-two), developed in the University of Hawaiʻi at Mānoa neutrino physics group led by Dr. John G. Learned. It contains the initial implementation of the 2D direction algorithm and a parallel (MPI) version used to study the algorithm's angular uncertainty in segmented scintillator detectors.
 
-Related publication:
+Related publications:
+
+> B. C. Crow, M. A. A. Dornfest, J. G. Learned, J. D. Seligman, N. S. Sibert, J. G. Yepez, and V. A. Li,
+> "Enhancing Angular Sensitivity of Segmented Antineutrino Detectors for Reactor Monitoring,"
+> *Physical Review Applied* **26**, 024019 (2026). [doi:10.1103/jrmk-r81s](https://doi.org/10.1103/jrmk-r81s)
 
 > J. G. Yepez et al., "Algorithm to extract direction in 2D discrete distributions and a continuous Frobenius norm,"
 > *AIP Advances* **16**, 025110 (2026). [doi:10.1063/5.0315079](https://doi.org/10.1063/5.0315079)
